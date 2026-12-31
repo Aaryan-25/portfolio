@@ -5,144 +5,158 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aaryan Ahuja, healthcare marketing</title>
 <meta name="description" content="Portfolio of Aaryan Ahuja: patient research, brand, print and digital marketing for healthcare. MHA student at TISS Mumbai.">
+<meta name="theme-color" content="#1b2350">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&family=Rozha+One&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- HERO: who he is, next to the flyer that folds into a house -->
-<header class="hero">
-  <nav class="wrap" aria-label="Main">
-    <a class="name" href="#top">Aaryan Ahuja</a>
-    <span><a href="#work">Work</a><a href="#more">More</a><a href="#contact">Contact</a></span>
-  </nav>
-  <div class="wrap hero-grid" id="top">
-    <div class="intro">
-      <h1>I market healthcare to families who don’t know it’s there yet</h1>
-      <p>I’m Aaryan, a Master of Hospital Administration student at TISS Mumbai and a marketing intern at Jaslok Hospital. I ask patients what they need, then make the flyer, the website and the follow-up that reach them.</p>
-      <p class="actions"><a class="btn" href="#work">See the Jaslok@Home work</a></p>
-    </div>
-    <div class="stage">
-      <div class="sheet" id="sheet" role="img" aria-label="Orange and cream Jaslok@Home flyer that folds into a small standing house. It reads: Recovery feels better at home.">
-        <div class="half left"><i class="panel"></i><i class="corner"><b></b></i><i class="strip"><b></b></i></div>
-        <div class="half right"><i class="panel"></i><i class="corner"><b></b></i><i class="strip"><b></b></i></div>
-      </div>
-      <button id="fold" type="button">Fold the flyer</button>
-    </div>
+<!-- HERO: Mumbai at dusk, cut from paper, with the flyer standing in it as a house -->
+<header class="dusk" id="top">
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#more">More</a><a href="#contact">Contact</a></nav>
+  <div class="title">
+    <h1>Aaryan Ahuja</h1>
+    <p>I market healthcare to families who don’t know it’s there yet.</p>
+  </div>
+  <svg class="scene" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <filter id="cut" x="-5%" y="-10%" width="110%" height="125%"><feDropShadow dx="0" dy="-3" stdDeviation="7" flood-color="#1b1140" flood-opacity=".35"/></filter>
+      <pattern id="win" width="22" height="30" patternUnits="userSpaceOnUse"><rect x="6" y="8" width="8" height="12" fill="#ffd38a" opacity=".75"/></pattern>
+      <pattern id="win2" width="44" height="60" patternUnits="userSpaceOnUse"><rect x="8" y="10" width="11" height="15" fill="#ffc66e"/><rect x="29" y="38" width="11" height="15" fill="#ffc66e"/></pattern>
+    </defs>
+    <!-- sun going into the sea -->
+    <circle cx="1010" cy="395" r="92" fill="#fff0c9" filter="url(#cut)"/>
+    <!-- far city -->
+    <path filter="url(#cut)" fill="#d9776f" d="M0 470V380h50v-60h46v40h40v-90h44v110h40v-50h54v70h40V300h34v-34h20v34h34v110h60v-30h70v50h500v-40h60v-60h50v30h40v-110h16v-30h12v30h16v110h50v-70h60v90h40V320h50v60h40v-90h44v100h60v80z"/>
+    <!-- sea -->
+    <path fill="#8a4f78" filter="url(#cut)" d="M0 455h1600v245H0z"/>
+    <path stroke="#ffd9a0" stroke-width="5" stroke-linecap="round" opacity=".75" d="M945 476h130M965 494h92M930 512h60M1010 512h70M975 530h54M955 548h26M1010 548h40"/>
+    <!-- Bandra-Worli Sea Link -->
+    <g fill="none" stroke="#3a2a62" stroke-width="2.5"><path d="M540 250L330 458M540 262L362 458M540 276L394 458M540 292L426 458M540 312L458 458M540 336L492 458M540 250L750 458M540 262L718 458M540 276L686 458M540 292L654 458M540 312L622 458M540 336L588 458"/></g>
+    <path fill="#3a2a62" d="M534 236h12l6 80 26 200h-15l-23-150-23 150h-15l26-200zM0 456h1100v11H0z"/>
+    <path fill="#3a2a62" d="M120 467h12v60h-12zM240 467h12v60h-12zM360 467h12v60h-12zM720 467h12v60h-12zM850 467h12v60h-12zM980 467h12v60h-12z"/>
+    <!-- near city: art deco blocks on the left, a domed hotel on the right -->
+    <g filter="url(#cut)">
+      <path id="leftcity" fill="#3b2c68" d="M0 700V430h70v-40h90v80h50V360h16v-18h70v18h16v130h50v-60q50-34 100 0v110h70v160z"/>
+      <path fill="#3b2c68" d="M1090 700V500h44v-54h14q0-34 30-34 30 0 30 34h22v-30h12v-20q0-62 62-72v-34h8v34q62 10 62 72v20h12v30h22q0-34 30-34t30 34h14v-60h70v-60h84v110h64v160z"/>
+    </g>
+    <path fill="url(#win)" d="M0 450h66v210H0zM88 420h66v240H88zM242 360h44v300h-44zM374 450h66v210h-66zM1144 480h66v180h-66zM1254 450h132v210h-132zM1408 480h44v180h-44zM1496 420h44v240h-44z"/>
+    <!-- low homes, and the hill the paper house stands on -->
+    <path filter="url(#cut)" fill="#2a2459" d="M0 700V590l60-46 60 46v-20h90v-40l56-40 56 40v50h70l50-38 50 38v20h560v-24l58-44 58 44v-30h100l62-48 62 48v40h90v-30l70-50 70 50v104z"/>
+    <path fill="url(#win2)" d="M132 600h88v60h-88zM220 540h88v120h-88zM1188 600h88v60h-88zM1320 540h88v120h-88z"/>
+    <!-- palms -->
+    <g fill="#1b1d49"><path d="M462 640q14-70 6-128h9q12 66 0 128z"/><path d="M472 512q-34-34-70-12 38 0 70 12-30 4-46 40 22-26 46-40 0 26 20 46-4-30-20-46 34-2 56 24-14-36-56-24 24-24 58-12-32-32-58 12-4-34-36-46 26 22 36 46z"/><path d="M1130 646q-14-60-4-104h9q-6 56 5 104z"/><path d="M1130 542q-30-30-62-10 34 0 62 10-26 4-40 36 20-24 40-36 0 24 18 40-4-26-18-40 30-2 50 22-12-32-50-22 22-22 52-10-28-30-52 10-4-30-32-42 22 20 32 42z"/></g>
+    <path filter="url(#cut)" fill="#1b2350" d="M0 700V655q400-46 800-46t800 46v45z"/>
+  </svg>
+  <div class="stage">
+    <div class="glow"></div>
+    <button class="sheet" id="sheet" type="button" aria-label="Jaslok@Home flyer, folded into a small house. Press to fold or unfold it.">
+      <span class="half left"><i class="panel"></i><i class="corner"><b></b></i><i class="strip"><b></b></i></span>
+      <span class="half right"><i class="panel"></i><i class="corner"><b></b></i><i class="strip"><b></b></i></span>
+    </button>
+    <p class="hint" id="hint">Tap to fold it into a house.</p>
   </div>
 </header>
 
 <main>
-<!-- CASE STUDY 1: what the bedside conversations showed -->
-<section id="work" class="wrap">
-  <h2>Jaslok@Home: most ward patients had never heard of it</h2>
-  <p class="lead">Jaslok Hospital can send a nurse, tests or equipment to a patient’s home after discharge. For my 2026 internship I set out to learn who needs that and how to reach them, starting with short bedside conversations with 54 patients and relatives.</p>
-  <div class="finding">
-    <figure>
-      <figcaption>Knew the hospital offers home care</figcaption>
-      <div class="bar"><span>Ward patients</span><i style="--v:29.2%"></i><strong>7 of 24</strong></div>
-      <div class="bar"><span>ICU families</span><i style="--v:70%"></i><strong>21 of 30</strong></div>
-    </figure>
-    <div>
-      <h3>What that changed</h3>
-      <p><strong>Tell people before discharge.</strong> The gap was in the wards, so the first touchpoint belongs at the bedside, not in an advert.</p>
-      <p><strong>Follow up on WhatsApp.</strong> It was the most requested way to get details, chosen by 21 of 54.</p>
-      <p><strong>Speak to the family.</strong> A son or daughter is often the one arranging care, so the message has to earn their trust too.</p>
-    </div>
-  </div>
-</section>
-
-<!-- CASE STUDY 2: the digital path, in the order a family meets it -->
-<section class="tint">
+<!-- RESEARCH: 54 people, one window each. Lit means they knew. -->
+<section class="night" id="work">
   <div class="wrap">
-    <h2>One scan takes a family from flyer to nurse</h2>
-    <p class="lead">I designed and built the digital side as a working demo: a website, a patient app, nurse profiles and an office inbox. Every name, bill and review in it is made up.</p>
-    <ol class="path">
-      <li><img src="media/phone-site.webp" width="600" height="990" loading="lazy" alt="Mobile home page with Send an enquiry and Call buttons"><h3>Scan and land</h3><p>The QR code on the flyer’s door is designed to open a mobile page with two choices: send an enquiry or call.</p></li>
-      <li><img src="media/phone-profile.webp" width="600" height="990" loading="lazy" alt="Demo nurse profile with a rating, years of service and patients cared for"><h3>Meet the nurse</h3><p>Each nurse’s card has its own QR code. It opens her profile, with ratings, languages and a way to request her.</p></li>
-      <li><div class="chat">
-        <p>Hello Asha, this is Jaslok Homecare about your inquiry for nursing care.</p>
-        <p>Dear family of Asha Sample,<br>Thank you for choosing our homecare service. Start date: 14 Nov. Please reply to confirm.</p>
-        <p class="me">Confirmed, thank you</p>
-        <p>We hope the nursing care met your needs. Could you share a quick rating out of 5?</p>
-        <small>Drawn from the platform’s templates, with a made-up patient</small>
-      </div><h3>Hear back on WhatsApp</h3><p>Enquiries land in one inbox. Message templates fill themselves in from the case, ready to send.</p></li>
-      <li><img src="media/phone-patient.webp" width="600" height="990" loading="lazy" alt="Demo patient app showing current care, balance and notices"><h3>Stay in the loop</h3><p>The family sees who is coming, until when and what is due. After care ends, they can leave a review.</p></li>
-    </ol>
-    <div class="video">
-      <video controls preload="none" poster="media/walkthrough-poster.jpg" width="1280" height="720"><source src="media/walkthrough.mp4" type="video/mp4"></video>
-      <div>
-        <h3>The whole thing in one minute</h3>
-        <p>A silent tour, from website enquiry to the nurse’s phone.</p>
-        <p class="actions"><a class="btn" href="https://aaryan-25.github.io/Jaslok-Home/">Open the live site</a><a href="https://aaryan-25.github.io/Jaslok-Home/about.html">Read about the platform</a></p>
-      </div>
+    <h2>I asked 54 people if they knew Jaslok could come home with them</h2>
+    <p class="lead">Every window is one person I met at the hospital. The lit ones knew it offers care at home.</p>
+    <div class="street">
+      <figure><div class="block ward" data-lit="7" data-all="24" role="img" aria-label="7 of 24 windows lit"></div><figcaption><strong>7 of 24</strong> in the wards</figcaption></figure>
+      <figure><div class="block icu" data-lit="21" data-all="30" role="img" aria-label="21 of 30 windows lit"></div><figcaption><strong>21 of 30</strong> outside the ICU</figcaption></figure>
     </div>
+    <p class="so">So the plan starts at the bedside, before discharge, and carries on over WhatsApp, the channel people asked for most.</p>
   </div>
 </section>
 
-<!-- CASE STUDY 3: the brand thinking behind the flyer -->
-<section class="warm">
+<!-- DIGITAL: what happens after the scan -->
+<section class="dawn">
+  <div class="wrap">
+    <h2>Then the door on the flyer opens</h2>
+    <p class="lead">Its QR code leads into a site and app I designed and built as a working demo. Everyone in it is made up.</p>
+  </div>
+  <ol class="phones">
+    <li><div class="phone"><img src="media/phone-site.webp" width="600" height="990" alt="Mobile home page with Send an enquiry and Call buttons"></div><h3>Land</h3><p>One page, two choices: send an enquiry or call.</p></li>
+    <li><div class="phone"><img src="media/phone-profile.webp" width="600" height="990" alt="Demo nurse profile with rating and years of service"></div><h3>Meet the nurse</h3><p>Her ratings and languages, and a way to ask for her.</p></li>
+    <li><div class="phone chat"><div>
+      <p>Hello Asha, this is Jaslok Homecare about your inquiry for nursing care.</p>
+      <p>Thank you for choosing our homecare service. Start date: 14 Nov. Please reply to confirm.</p>
+      <p class="me">Confirmed, thank you</p>
+      <p>We hope the nursing care met your needs. Could you share a quick rating out of 5?</p></div></div><h3>Talk on WhatsApp</h3><p>Messages fill themselves in from the case. This one is a sample.</p></li>
+    <li><div class="phone"><img src="media/phone-patient.webp" width="600" height="990" alt="Demo patient app showing current care and balance"></div><h3>Stay in the loop</h3><p>Who is coming, until when, and what is due.</p></li>
+  </ol>
+  <div class="wrap film">
+    <video controls preload="none" poster="media/walkthrough-poster.jpg" width="1280" height="720"><source src="media/walkthrough.mp4" type="video/mp4"></video>
+    <p class="actions"><a class="btn" href="https://aaryan-25.github.io/Jaslok-Home/">Try the site</a><a href="https://aaryan-25.github.io/Jaslok-Home/about.html">How it works</a></p>
+  </div>
+</section>
+
+<!-- BRAND: the flyer itself -->
+<section class="table">
   <div class="wrap brand">
+    <div class="desk"><img class="flat" src="media/flyer.webp" width="1200" height="1697" loading="lazy" alt="The flyer printed flat: orange corners, a peach roof, and an orange door holding the QR code"></div>
     <div>
-      <h2>A brand that feels like home, not like a hospital</h2>
+      <h2>Hospitals are teal. Home isn’t.</h2>
+      <p class="lead">So I proposed orange, cream and a door.</p>
+      <p>One A4 sheet, four folds, no glue. It arrives as a flyer and stays by the bed as a house, with a real person’s name on it instead of a helpline.</p>
       <p class="promise">“Hospital-grade care at home, from the Jaslok team that treated you.”</p>
-      <p>That is the positioning line I proposed. The look follows from it: warm orange and cream in place of hospital teal, signed “by Jaslok Hospital” so it keeps the parent’s trust.</p>
+      <p>That’s the promise I wrote for it.</p>
     </div>
-    <dl>
-      <dt>Something families keep</dt><dd>One A4 sheet, four folds, no glue. It works as a handout or newspaper insert, then stands by the bed as a house.</dd>
-      <dt>One message</dt><dd>“Recovery feels better at home.” Only three services are named; the QR door leads to the rest.</dd>
-      <dt>A person, not a helpline</dt><dd>The flyer names who will pick up the phone, and every nurse gets a card of her own to hand over.</dd>
-    </dl>
   </div>
 </section>
 
-<!-- CASE STUDY 4: market size, with the working shown -->
-<section class="wrap market">
-  <img src="media/map.webp" width="900" height="990" loading="lazy" alt="Map of south Mumbai with a 5 km circle around Jaslok Hospital, covering Worli, Parel, Byculla, Malabar Hill, Bhuleshwar and Fort">
-  <div>
-    <h2>Sizing the market within 5 km</h2>
-    <p class="big">₹108 crore a year</p>
-    <p>My estimate of what families in this circle spend on home care, with a range of ₹39 to 257 crore.</p>
-    <ul>
-      <li><strong>15.9 lakh people</strong> live inside it, counted ward by ward from Census 2011.</li>
-      <li><strong>₹20 crore</strong> comes from care after a hospital stay.</li>
-      <li><strong>₹88 crore</strong> comes from older people who need daily help.</li>
-    </ul>
-    <p class="note">Built from the census, national health surveys, published care prices and typical home-care bills. The share of families who pay for care, 20%, is my assumption; it drives much of the range.</p>
+<!-- MARKET -->
+<section class="sea">
+  <div class="wrap market">
+    <div>
+      <h2>₹108 crore a year, inside one circle</h2>
+      <p class="lead">My estimate of what families within 5 km of Jaslok spend on home care.</p>
+      <p>I counted 15.9 lakh people ward by ward, then split the spending: ₹20 crore after a hospital stay, ₹88 crore for older people who need daily help.</p>
+      <p class="note">The honest range is ₹39 to 257 crore. It rests on census data, national health surveys, care prices, and my assumption that 20% of families pay for care.</p>
+    </div>
+    <img src="media/map.webp" width="900" height="990" loading="lazy" alt="Map of south Mumbai with a 5 km circle around Jaslok Hospital">
   </div>
 </section>
 
-<!-- EVERYTHING ELSE -->
-<section id="more" class="tint">
+<!-- EVERYTHING ELSE: one paper tile each -->
+<section class="shelf" id="more">
   <div class="wrap">
-    <h2>More of what I do</h2>
-    <div class="more">
-      <article><h3>Hospital research</h3>
-        <p><strong>PM-JAY and the cost of cancer surgery.</strong> A paper with co-authors at HBCHRC comparing government package rates with what hospitals bill. In the publication process.</p>
-        <p><strong>Patient falls at P.D. Hinduja Hospital.</strong> Collected and analysed data for the Quality Department during my internship there.</p></article>
-      <article><h3>Marketing at TISS</h3>
-        <p><strong>Recura and SilverLink.</strong> Contributed to two peer marketing projects on home and elder care. Both found that trust in the carer is a top worry for families.</p></article>
-      <article><h3>AI, from scratch</h3>
-        <p><strong><a href="https://github.com/Aaryan-25/shloka-gpt">shloka-gpt</a>.</strong> A small GPT-style model trained only on the Bhagavad Gita, to see how AI picks up Sanskrit metre and word patterns.</p></article>
-      <article><h3>On campus</h3>
-        <p><strong>Student Council Representative</strong> for the MHA class of 2025–27.</p>
-        <p><strong>Women’s Cricket Initiative</strong>, student coordinator since August 2025.</p>
-        <p><strong>Health and Wellbeing Committee</strong>, member since July 2025.</p></article>
+    <h2>Also on my shelf</h2>
+    <div class="tiles">
+      <a class="tile diya" href="https://github.com/Aaryan-25/shloka-gpt">
+        <svg viewBox="0 0 200 130" aria-hidden="true"><circle cx="100" cy="58" r="50" fill="#ffb347" opacity=".25"/><path fill="#ffd77a" d="M100 8q30 38 0 66-30-28 0-66z"/><path fill="#f07321" d="M100 34q14 20 0 38-14-18 0-38z"/><path fill="#c9552b" d="M30 74q70 26 140 0-8 48-70 48T30 74z"/><path fill="#e8824e" d="M30 74q70-16 140 0-70 26-140 0z"/></svg>
+        <h3>shloka-gpt</h3><p>A small AI I trained from scratch on nothing but the Bhagavad Gita.</p></a>
+      <div class="tile cricket">
+        <svg viewBox="0 0 200 130" aria-hidden="true"><g transform="rotate(38 90 70)"><rect x="80" y="30" width="26" height="92" rx="9" fill="#f3d3a0"/><path d="M93 34v84" stroke="#d9ad6c" stroke-width="3"/><rect x="88" y="-8" width="10" height="40" rx="4" fill="#1b2350"/></g><circle cx="150" cy="92" r="19" fill="#c8323a"/><path d="M137 80q14 12 11 30M144 76q14 12 11 34" stroke="#fff" stroke-width="2" fill="none" stroke-dasharray="4 3"/></svg>
+        <h3>Women’s cricket at TISS</h3><p>I coordinate the initiative. I’m also student council rep for the MHA class and on the health and wellbeing committee.</p></div>
+      <div class="tile paper">
+        <svg viewBox="0 0 200 130" aria-hidden="true"><rect x="62" y="12" width="82" height="108" rx="4" fill="#cfe0e8" transform="rotate(-7 100 66)"/><rect x="62" y="12" width="82" height="108" rx="4" fill="#fff"/><path d="M76 34h54M76 48h54M76 62h36" stroke="#9db7c4" stroke-width="5" stroke-linecap="round"/><circle cx="126" cy="92" r="21" fill="#f07321"/><path d="M117 83h18M117 90h18M118 83q14 0 14 5t-14 6l12 12" stroke="#fff" stroke-width="3" fill="none"/></svg>
+        <h3>What cancer surgery costs</h3><p>A paper with co-authors at HBCHRC on PM-JAY rates and hospital bills. In the publication process.</p></div>
+      <div class="tile bed">
+        <svg viewBox="0 0 200 130" aria-hidden="true"><path d="M28 30v86M172 62v54" stroke="#1b2350" stroke-width="8" stroke-linecap="round"/><rect x="28" y="76" width="144" height="22" rx="5" fill="#fff"/><path fill="#5c8fa8" d="M78 60h86q8 0 8 8v20H78z"/><rect x="38" y="58" width="38" height="20" rx="9" fill="#fff"/><path fill="#ffc66e" d="M118 14h8v14h14v8h-14v14h-8V36h-14v-8h14z"/></svg>
+        <h3>Patient falls at Hinduja</h3><p>Data collection and analysis for the Quality Department, during my internship.</p></div>
+      <div class="tile hands">
+        <svg viewBox="0 0 200 130" aria-hidden="true"><path fill="#fff3dd" d="M46 48l74-34v92L46 76z"/><rect x="28" y="46" width="26" height="32" rx="8" fill="#1b2350"/><path fill="#1b2350" d="M52 78h18l8 36H60z"/><path d="M136 44q12 16 0 34M152 32q22 28 0 58" stroke="#fff3dd" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+        <h3>Recura and SilverLink</h3><p>Two peer marketing projects at TISS on care for older people. Both kept coming back to trust.</p></div>
     </div>
   </div>
 </section>
 </main>
 
-<!-- CONTACT: email, LinkedIn and CV appear here once filled in at the top of script.js -->
-<footer id="contact" class="hero">
+<!-- CONTACT: the same street at night, every window lit. Links come from the top of script.js -->
+<footer class="end" id="contact">
   <div class="wrap">
-    <h2>Looking for a healthcare marketer?</h2>
-    <p>I finish my MHA in 2027 and can start from July.</p>
+    <h2>Say hello</h2>
+    <p class="lead">I finish my MHA in 2027 and can start from July.</p>
     <p class="actions" id="links"><a class="btn" href="https://github.com/Aaryan-25">See my GitHub</a></p>
-    <p class="note">Jaslok@Home work shown here was made during my internship. The flyer and brand are proposals, not live hospital campaigns.</p>
   </div>
+  <div class="row" aria-hidden="true"></div>
+  <p class="note">Jaslok@Home was made during my internship. The flyer and brand are proposals, not live hospital campaigns.</p>
 </footer>
 <script src="script.js"></script>
 </body>

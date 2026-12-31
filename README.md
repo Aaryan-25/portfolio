@@ -1,14 +1,14 @@
 # Aaryan Ahuja: healthcare marketing portfolio
 
-A one-page portfolio led by the Jaslok@Home work: patient research, a flyer that folds into a house, the digital path from QR code to nurse, positioning and market sizing. Research, AI and campus work follow.
+A one-page portfolio led by the Jaslok@Home work: patient research, a flyer that folds into a house, the digital path from QR code to nurse, positioning and market sizing. Research, AI and campus work follow. The page is drawn as a paper-cut Mumbai evening.
 
 Plain HTML, CSS and JavaScript, with nothing to install. Open `index.html` to see it.
 
 | File | What it holds |
 |---|---|
 | `index.html` | All the words and sections |
-| `style.css` | Colours, layout and the folding flyer |
-| `script.js` | Your email, LinkedIn and CV links (top of the file), and the fold button |
+| `style.css` | Colours, layout, tiles and the folding flyer |
+| `script.js` | Your email, LinkedIn and CV links (top of the file), the folding, and the lit windows |
 | `media/` | Images and the one-minute video |
 
 ## Put it online
