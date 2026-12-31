@@ -58,11 +58,14 @@
     </button>
     <p class="hint" id="hint">Tap to fold it into a house.</p>
   </div>
+  <!-- marigolds, drawn by flowers.js -->
+  <svg class="scene garden" id="garden" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
 </header>
 
 <main>
 <!-- RESEARCH: 54 people, one window each. Lit means they knew. -->
 <section class="night" id="work">
+  <div class="petals" id="petals" aria-hidden="true"></div>
   <div class="wrap">
     <h2>I asked 54 people if they knew Jaslok could come home with them</h2>
     <p class="lead">Every window is one person I met at the hospital. The lit ones knew it offers care at home.</p>
@@ -76,6 +79,7 @@
 
 <!-- DIGITAL: what happens after the scan -->
 <section class="dawn">
+  <div class="toran" id="toran" aria-hidden="true"></div>
   <div class="wrap">
     <h2>Then the door on the flyer opens</h2>
     <p class="lead">Its QR code leads into a site and app I designed and built as a working demo. Everyone in it is made up.</p>
@@ -159,5 +163,6 @@
   <p class="note">Jaslok@Home was made during my internship. The flyer and brand are proposals, not live hospital campaigns.</p>
 </footer>
 <script src="script.js"></script>
+<script src="flowers.js"></script>
 </body>
 </html>

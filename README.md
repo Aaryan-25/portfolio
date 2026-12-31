@@ -9,6 +9,7 @@ Plain HTML, CSS and JavaScript, with nothing to install. Open `index.html` to se
 | `index.html` | All the words and sections |
 | `style.css` | Colours, layout, tiles and the folding flyer |
 | `script.js` | Your email, LinkedIn and CV links (top of the file), the folding, and the lit windows |
+| `flowers.js` | The marigolds: the hill, the falling petals and the garland |
 | `media/` | Images and the one-minute video |
 
 ## Put it online
